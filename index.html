@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Astrology Website - Daily Rashifal & Future</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🔮 Free Astrology</div>
+    <nav class="nav">
+      <a href="#rashifal">राशिफल</a>
+      <a href="#future">भविष्य</a>
+      <a href="#contact">संपर्क</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>स्वागत है!</h1>
+    <p>यहाँ देखें <strong>आज का राशिफल</strong> और जानें अपना <strong>भविष्य</strong>.</p>
+    <a href="#rashifal" class="btn">आज का राशिफल देखें</a>
+  </section>
+
+  <section id="rashifal" class="section">
+    <h2>आज का राशिफल</h2>
+    <div class="grid" id="signsGrid"></div>
+    <div id="rashifalBox" class="box hide"></div>
+  </section>
+
+  <section id="future" class="section">
+    <h2>अपना भविष्य (Sun Sign)</h2>
+    <form id="futureForm" class="form">
+      <label>नाम:</label>
+      <input type="text" id="fname" required />
+      <label>जन्म तिथि:</label>
+      <input type="date" id="dob" required />
+      <button type="submit" class="btn">भविष्य देखें</button>
+    </form>
+    <div id="futureResult" class="box hide"></div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>संपर्क करें</h2>
+    <p>Astrology consultation ke liye contact karein: <strong>astro@example.com</strong></p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Free Astrology Website. Made with ❤️</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
